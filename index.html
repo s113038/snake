@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>貪吃蛇</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>貪吃蛇</h1>
+    <div class="game-container">
+        <canvas id="gameCanvas" width="600" height="600"></canvas>
+        <div id="gameOver" class="game-overlay">
+            <div id="gameOverText"></div>
+            <button id="restartButton">重新開始</button>
+        </div>
+    </div>
+    <div class="score-container">
+        <h2>分數: <span id="score">0</span></h2>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
